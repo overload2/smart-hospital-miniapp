@@ -1,0 +1,1 @@
+"use strict";const e=require("./request.js");exports.aiChat=function(t){return e.request({url:"/app/ai/chat",method:"POST",data:t})},exports.getAiSessionDetail=function(t){return e.request({url:`/app/ai/sessions/${t}`,method:"GET"})},exports.getAiSessions=function(){return e.request({url:"/app/ai/sessions",method:"GET"})};

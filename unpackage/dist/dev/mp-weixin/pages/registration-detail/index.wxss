@@ -1,0 +1,137 @@
+/**
+ * 这里是uni-app内置的常用样式变量
+ *
+ * uni-app 官方扩展插件及插件市场（https://ext.dcloud.net.cn）上很多三方插件均使用了这些样式变量
+ * 如果你是插件开发者，建议你使用scss预处理，并在插件代码中直接使用这些变量（无需 import 这个文件），方便用户通过搭积木的方式开发整体风格一致的App
+ *
+ */
+/**
+ * 如果你是App开发者（插件使用者），你可以通过修改这些变量来定制自己的插件主题，实现自定义主题功能
+ *
+ * 如果你的项目同样使用了scss预处理，你也可以直接在你的 scss 代码中使用如下变量，同时无需 import 这个文件
+ */
+/* 颜色变量 */
+/* 行为相关颜色 */
+/* 文字基本颜色 */
+/* 背景颜色 */
+/* 边框颜色 */
+/* 尺寸变量 */
+/* 文字尺寸 */
+/* 图片尺寸 */
+/* Border Radius */
+/* 水平间距 */
+/* 垂直间距 */
+/* 透明度 */
+/* 文章场景相关 */
+.detail-container.data-v-4672b2f1 {
+  min-height: 100vh;
+  background: #F5F5F5;
+  padding-bottom: 120rpx;
+}
+.status-card.data-v-4672b2f1 {
+  padding: 50rpx 30rpx;
+  text-align: center;
+}
+.status-card.pending.data-v-4672b2f1 {
+  background: linear-gradient(135deg, #FAAD14 0%, #FFC53D 100%);
+}
+.status-card.consulting.data-v-4672b2f1 {
+  background: linear-gradient(135deg, #1890FF 0%, #36A3FF 100%);
+}
+.status-card.completed.data-v-4672b2f1 {
+  background: linear-gradient(135deg, #52C41A 0%, #73D13D 100%);
+}
+.status-card.cancelled.data-v-4672b2f1 {
+  background: linear-gradient(135deg, #999999 0%, #BBBBBB 100%);
+}
+.status-card .status-text.data-v-4672b2f1 {
+  font-size: 40rpx;
+  font-weight: bold;
+  color: #FFFFFF;
+  display: block;
+}
+.status-card .status-tip.data-v-4672b2f1 {
+  font-size: 26rpx;
+  color: rgba(255, 255, 255, 0.9);
+  margin-top: 16rpx;
+  display: block;
+}
+.info-card.data-v-4672b2f1 {
+  background: #FFFFFF;
+  margin: 20rpx;
+  border-radius: 16rpx;
+  padding: 30rpx;
+}
+.info-card .card-title.data-v-4672b2f1 {
+  font-size: 32rpx;
+  font-weight: bold;
+  color: #333;
+  padding-bottom: 20rpx;
+  border-bottom: 1rpx solid #EEEEEE;
+}
+.info-card .info-list .info-item.data-v-4672b2f1 {
+  display: flex;
+  justify-content: space-between;
+  padding: 20rpx 0;
+  border-bottom: 1rpx solid #F5F5F5;
+}
+.info-card .info-list .info-item.data-v-4672b2f1:last-child {
+  border-bottom: none;
+}
+.info-card .info-list .info-item .label.data-v-4672b2f1 {
+  font-size: 28rpx;
+  color: #666;
+  flex-shrink: 0;
+}
+.info-card .info-list .info-item .value.data-v-4672b2f1 {
+  font-size: 28rpx;
+  color: #333;
+  text-align: right;
+  margin-left: 20rpx;
+}
+.info-card .info-list .info-item .value.highlight.data-v-4672b2f1 {
+  color: #1890FF;
+  font-weight: bold;
+}
+.info-card .info-list .info-item .value.fee.data-v-4672b2f1 {
+  color: #FF6B35;
+  font-weight: bold;
+}
+.action-bar.data-v-4672b2f1 {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: #FFFFFF;
+  padding: 20rpx 30rpx;
+  padding-bottom: calc(20rpx + env(safe-area-inset-bottom));
+  box-shadow: 0 -2rpx 10rpx rgba(0, 0, 0, 0.05);
+  display: flex;
+  gap: 20rpx;
+}
+.action-bar .btn-pay.data-v-4672b2f1 {
+  flex: 1;
+  height: 88rpx;
+  line-height: 88rpx;
+  background: #1890FF;
+  color: #FFFFFF;
+  font-size: 32rpx;
+  border-radius: 44rpx;
+  border: none;
+}
+.action-bar .btn-pay.data-v-4672b2f1::after {
+  border: none;
+}
+.action-bar .btn-cancel.data-v-4672b2f1 {
+  flex: 1;
+  height: 88rpx;
+  line-height: 88rpx;
+  background: #FF4D4F;
+  color: #FFFFFF;
+  font-size: 32rpx;
+  border-radius: 44rpx;
+  border: none;
+}
+.action-bar .btn-cancel.data-v-4672b2f1::after {
+  border: none;
+}

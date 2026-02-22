@@ -1,0 +1,367 @@
+/**
+ * 这里是uni-app内置的常用样式变量
+ *
+ * uni-app 官方扩展插件及插件市场（https://ext.dcloud.net.cn）上很多三方插件均使用了这些样式变量
+ * 如果你是插件开发者，建议你使用scss预处理，并在插件代码中直接使用这些变量（无需 import 这个文件），方便用户通过搭积木的方式开发整体风格一致的App
+ *
+ */
+/**
+ * 如果你是App开发者（插件使用者），你可以通过修改这些变量来定制自己的插件主题，实现自定义主题功能
+ *
+ * 如果你的项目同样使用了scss预处理，你也可以直接在你的 scss 代码中使用如下变量，同时无需 import 这个文件
+ */
+/* 颜色变量 */
+/* 行为相关颜色 */
+/* 文字基本颜色 */
+/* 背景颜色 */
+/* 边框颜色 */
+/* 尺寸变量 */
+/* 文字尺寸 */
+/* 图片尺寸 */
+/* Border Radius */
+/* 水平间距 */
+/* 垂直间距 */
+/* 透明度 */
+/* 文章场景相关 */
+.schedule-container.data-v-36fbd2c4 {
+  min-height: 100vh;
+  background: #F5F5F5;
+  padding-bottom: 160rpx;
+}
+.doctor-info.data-v-36fbd2c4 {
+  display: flex;
+  align-items: center;
+  background: linear-gradient(135deg, #1890FF 0%, #36A3FF 100%);
+  padding: 40rpx 30rpx;
+}
+.doctor-info .avatar-wrapper .avatar.data-v-36fbd2c4 {
+  width: 100rpx;
+  height: 100rpx;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.3);
+}
+.doctor-info .info.data-v-36fbd2c4 {
+  margin-left: 24rpx;
+}
+.doctor-info .info .name.data-v-36fbd2c4 {
+  font-size: 36rpx;
+  font-weight: bold;
+  color: #FFFFFF;
+  display: block;
+}
+.doctor-info .info .tip.data-v-36fbd2c4 {
+  font-size: 26rpx;
+  color: rgba(255, 255, 255, 0.8);
+  margin-top: 8rpx;
+  display: block;
+}
+.section-title.data-v-36fbd2c4 {
+  font-size: 30rpx;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 20rpx;
+}
+.date-section.data-v-36fbd2c4 {
+  background: #FFFFFF;
+  padding: 30rpx;
+  margin-bottom: 20rpx;
+}
+.date-section .date-scroll.data-v-36fbd2c4 {
+  white-space: nowrap;
+}
+.date-section .date-list.data-v-36fbd2c4 {
+  display: flex;
+}
+.date-section .date-list .date-item.data-v-36fbd2c4 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 120rpx;
+  height: 150rpx;
+  margin-right: 20rpx;
+  background: #F5F5F5;
+  border-radius: 12rpx;
+  flex-shrink: 0;
+}
+.date-section .date-list .date-item .weekday.data-v-36fbd2c4 {
+  font-size: 24rpx;
+  color: #666;
+}
+.date-section .date-list .date-item .day.data-v-36fbd2c4 {
+  font-size: 28rpx;
+  color: #333;
+  font-weight: bold;
+  margin-top: 8rpx;
+}
+.date-section .date-list .date-item .status.data-v-36fbd2c4 {
+  font-size: 20rpx;
+  color: #52C41A;
+  margin-top: 8rpx;
+}
+.date-section .date-list .date-item .status.no.data-v-36fbd2c4 {
+  color: #999;
+}
+.date-section .date-list .date-item.active.data-v-36fbd2c4 {
+  background: #1890FF;
+}
+.date-section .date-list .date-item.active .weekday.data-v-36fbd2c4,
+.date-section .date-list .date-item.active .day.data-v-36fbd2c4 {
+  color: #FFFFFF;
+}
+.date-section .date-list .date-item.active .status.data-v-36fbd2c4 {
+  color: rgba(255, 255, 255, 0.8);
+}
+.date-section .date-list .date-item.disabled.data-v-36fbd2c4 {
+  opacity: 0.6;
+}
+.date-section .date-list .date-item.disabled .weekday.data-v-36fbd2c4,
+.date-section .date-list .date-item.disabled .day.data-v-36fbd2c4 {
+  color: #999;
+}
+.period-section.data-v-36fbd2c4 {
+  background: #FFFFFF;
+  padding: 30rpx;
+  margin-bottom: 20rpx;
+}
+.period-section .period-tabs.data-v-36fbd2c4 {
+  display: flex;
+}
+.period-section .period-tabs .period-tab.data-v-36fbd2c4 {
+  flex: 1;
+  height: 80rpx;
+  line-height: 80rpx;
+  text-align: center;
+  background: #F5F5F5;
+  border-radius: 8rpx;
+  margin-right: 20rpx;
+  font-size: 28rpx;
+  color: #666;
+}
+.period-section .period-tabs .period-tab.data-v-36fbd2c4:last-child {
+  margin-right: 0;
+}
+.period-section .period-tabs .period-tab.active.data-v-36fbd2c4 {
+  background: #E6F7FF;
+  color: #1890FF;
+  border: 2rpx solid #1890FF;
+}
+.period-section .period-tabs .period-tab.disabled.data-v-36fbd2c4 {
+  opacity: 0.5;
+  color: #999;
+}
+.detail-slots-section.data-v-36fbd2c4 {
+  background: #FFFFFF;
+  padding: 30rpx;
+}
+.detail-slots-section .schedule-info.data-v-36fbd2c4 {
+  margin-bottom: 20rpx;
+}
+.detail-slots-section .schedule-info .fee.data-v-36fbd2c4 {
+  font-size: 28rpx;
+  color: #FF6B35;
+  font-weight: bold;
+}
+.detail-slots-section .slots-grid.data-v-36fbd2c4 {
+  display: flex;
+  flex-wrap: wrap;
+}
+.detail-slots-section .slots-grid .slot-item.data-v-36fbd2c4 {
+  width: calc(33.33% - 14rpx);
+  height: 100rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: #F5F5F5;
+  border-radius: 8rpx;
+  margin-right: 20rpx;
+  margin-bottom: 20rpx;
+  border: 2rpx solid transparent;
+}
+.detail-slots-section .slots-grid .slot-item.data-v-36fbd2c4:nth-child(3n) {
+  margin-right: 0;
+}
+.detail-slots-section .slots-grid .slot-item .time-range.data-v-36fbd2c4 {
+  font-size: 26rpx;
+  color: #333;
+}
+.detail-slots-section .slots-grid .slot-item .slot-status.data-v-36fbd2c4 {
+  font-size: 22rpx;
+  color: #999;
+  margin-top: 6rpx;
+}
+.detail-slots-section .slots-grid .slot-item.available.data-v-36fbd2c4 {
+  background: #F6FFED;
+  border-color: #B7EB8F;
+}
+.detail-slots-section .slots-grid .slot-item.available .time-range.data-v-36fbd2c4 {
+  color: #52C41A;
+}
+.detail-slots-section .slots-grid .slot-item.available .slot-status.data-v-36fbd2c4 {
+  color: #52C41A;
+}
+.detail-slots-section .slots-grid .slot-item.selected.data-v-36fbd2c4 {
+  background: #1890FF;
+  border-color: #1890FF;
+}
+.detail-slots-section .slots-grid .slot-item.selected .time-range.data-v-36fbd2c4,
+.detail-slots-section .slots-grid .slot-item.selected .slot-status.data-v-36fbd2c4 {
+  color: #FFFFFF;
+}
+.detail-slots-section .slots-grid .slot-item.full.data-v-36fbd2c4 {
+  background: #FFF1F0;
+  border-color: #FFA39E;
+}
+.detail-slots-section .slots-grid .slot-item.full .time-range.data-v-36fbd2c4 {
+  color: #FF4D4F;
+}
+.detail-slots-section .slots-grid .slot-item.full .slot-status.data-v-36fbd2c4 {
+  color: #FF4D4F;
+}
+.detail-slots-section .slots-grid .slot-item.booked.data-v-36fbd2c4 {
+  background: #E6F7FF;
+  border-color: #91D5FF;
+}
+.detail-slots-section .slots-grid .slot-item.booked .time-range.data-v-36fbd2c4 {
+  color: #1890FF;
+}
+.detail-slots-section .slots-grid .slot-item.booked .slot-status.data-v-36fbd2c4 {
+  color: #1890FF;
+}
+.bottom-bar.data-v-36fbd2c4 {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: #FFFFFF;
+  padding: 20rpx 30rpx;
+  padding-bottom: calc(20rpx + env(safe-area-inset-bottom));
+  box-shadow: 0 -4rpx 20rpx rgba(0, 0, 0, 0.05);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.bottom-bar .selected-info.data-v-36fbd2c4 {
+  flex: 1;
+}
+.bottom-bar .selected-info .info-text.data-v-36fbd2c4 {
+  font-size: 26rpx;
+  color: #666;
+  display: block;
+}
+.bottom-bar .selected-info .fee-text.data-v-36fbd2c4 {
+  font-size: 32rpx;
+  color: #FF6B35;
+  font-weight: bold;
+  margin-top: 4rpx;
+  display: block;
+}
+.bottom-bar .confirm-btn.data-v-36fbd2c4 {
+  width: 240rpx;
+  height: 80rpx;
+  line-height: 80rpx;
+  background: #1890FF;
+  color: #FFFFFF;
+  font-size: 30rpx;
+  border-radius: 40rpx;
+  text-align: center;
+  border: none;
+}
+.bottom-bar .confirm-btn.data-v-36fbd2c4::after {
+  border: none;
+}
+.loading.data-v-36fbd2c4,
+.empty.data-v-36fbd2c4 {
+  text-align: center;
+  padding: 60rpx 0;
+  color: #999;
+  font-size: 28rpx;
+}
+.modal.data-v-36fbd2c4 {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+.modal .modal-content.data-v-36fbd2c4 {
+  width: 90%;
+  background: #FFFFFF;
+  border-radius: 16rpx;
+  overflow: hidden;
+}
+.modal .modal-title.data-v-36fbd2c4 {
+  font-size: 34rpx;
+  font-weight: bold;
+  color: #333;
+  text-align: center;
+  padding: 30rpx;
+  border-bottom: 1rpx solid #EEEEEE;
+}
+.modal .modal-body.data-v-36fbd2c4 {
+  padding: 30rpx;
+}
+.modal .modal-body .info-row.data-v-36fbd2c4 {
+  display: flex;
+  justify-content: space-between;
+  padding: 16rpx 0;
+}
+.modal .modal-body .info-row .label.data-v-36fbd2c4 {
+  font-size: 28rpx;
+  color: #666;
+}
+.modal .modal-body .info-row .value.data-v-36fbd2c4 {
+  font-size: 28rpx;
+  color: #333;
+}
+.modal .modal-body .info-row .value.fee.data-v-36fbd2c4 {
+  color: #FF6B35;
+  font-weight: bold;
+}
+.modal .modal-body .symptom-input.data-v-36fbd2c4 {
+  margin-top: 20rpx;
+}
+.modal .modal-body .symptom-input .label.data-v-36fbd2c4 {
+  font-size: 28rpx;
+  color: #666;
+  display: block;
+  margin-bottom: 16rpx;
+}
+.modal .modal-body .symptom-input textarea.data-v-36fbd2c4 {
+  width: 100%;
+  height: 150rpx;
+  background: #F5F5F5;
+  border-radius: 8rpx;
+  padding: 16rpx;
+  font-size: 28rpx;
+  box-sizing: border-box;
+}
+.modal .modal-footer.data-v-36fbd2c4 {
+  display: flex;
+  border-top: 1rpx solid #EEEEEE;
+}
+.modal .modal-footer button.data-v-36fbd2c4 {
+  flex: 1;
+  height: 100rpx;
+  line-height: 100rpx;
+  font-size: 32rpx;
+  border-radius: 0;
+  border: none;
+}
+.modal .modal-footer button.data-v-36fbd2c4::after {
+  border: none;
+}
+.modal .modal-footer .btn-cancel.data-v-36fbd2c4 {
+  background: #FFFFFF;
+  color: #666;
+}
+.modal .modal-footer .btn-confirm.data-v-36fbd2c4 {
+  background: #1890FF;
+  color: #FFFFFF;
+}

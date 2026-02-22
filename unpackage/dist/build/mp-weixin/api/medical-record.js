@@ -1,0 +1,1 @@
+"use strict";const e=require("./request.js");exports.getMedicalRecordDetail=function(r){return e.request({url:`/app/medical-record/${r}`,method:"GET"})},exports.getMyMedicalRecords=function(){return e.request({url:"/app/medical-record/my-list",method:"GET"})};

@@ -1,0 +1,1 @@
+"use strict";exports._imports_0="/static/avatar-default.png",exports._imports_0$1="/static/logo.png",exports._imports_0$2="/static/empty.png",exports._imports_0$3="/static/icon-guide.png",exports._imports_1="/static/icon-consult.png",exports._imports_2="/static/ai-avatar.png";

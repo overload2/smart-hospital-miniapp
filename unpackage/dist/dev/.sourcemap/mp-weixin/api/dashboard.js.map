@@ -1,0 +1,1 @@
+{"version":3,"file":"dashboard.js","sources":["api/dashboard.js"],"sourcesContent":["  import request from './request'\n\n  // 获取首页统计数据\n  export function getStats() {\n    return request({\n      url: '/dashboard/stats',\n      method: 'GET'\n    })\n  }"],"names":["request"],"mappings":";;AAGS,SAAS,WAAW;AACzB,SAAOA,oBAAQ;AAAA,IACb,KAAK;AAAA,IACL,QAAQ;AAAA,EACd,CAAK;AACL;;"}

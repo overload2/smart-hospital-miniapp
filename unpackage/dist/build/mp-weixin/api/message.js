@@ -1,0 +1,1 @@
+"use strict";const e=require("./request.js");exports.getMyMessages=function(t=1,r=20){return e.request({url:"/app/message/my-list",method:"GET",data:{pageNum:t,pageSize:r}})},exports.getUnreadCount=function(){return e.request({url:"/app/message/unread-count",method:"GET"})},exports.readMessage=function(t){return e.request({url:"/app/message/read/"+t,method:"POST"})};

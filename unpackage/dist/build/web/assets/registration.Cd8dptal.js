@@ -1,0 +1,1 @@
+import{r}from"./index-BbPEJCkU.js";function t(){return r({url:"/app/registration/my-list",method:"GET"})}function n(t){return r({url:"/app/registration/"+t,method:"GET"})}function a(t){return r({url:"/app/registration/cancel/"+t,method:"POST"})}function e(t){return r({url:"/app/registration/pay/"+t,method:"POST"})}export{n as a,a as c,t as g,e as p};
